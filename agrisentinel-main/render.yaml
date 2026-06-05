@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: agri-sentinel
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GOOGLE_GENAI_API_KEY
+        sync: false
